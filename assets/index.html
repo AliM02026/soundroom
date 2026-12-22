@@ -10,7 +10,7 @@
    PICTURE: live sonar rings pulsing with the beat, the real waveform drawn as a ring
    COLOUR and TYPE: deep sea teal ground, sea-glass support, coral accent; Outfit + Inter
    LAYOUT: stage + transport first, journeys row, then channel cards in a wrapping grid */
-:root{color-scheme:dark;--bg:#0a1d22;--panel:#0f2c34;--panel2:#133640;--line:#1f4a55;--ink:#e9f4f1;--mute:#9fc0ba;--sea:#7fd1c1;--coral:#ff8466}
+:root{color-scheme:dark;--bg:#08192D;--panel:#0F2540;--panel2:#0B346E;--line:#1E4A6B;--ink:#FCFAF2;--mute:#BDC0BA;--sea:#69B0AC;--coral:#FB966E}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -20,19 +20,19 @@ p{margin:0}
 .band{padding:clamp(20px,3.5vw,48px) max(5vw,16px);max-width:1240px;margin:0 auto}
 .top{padding-bottom:0}.top p{color:var(--mute);max-width:62ch;margin-top:10px}
 .fig{position:relative;min-height:340px}.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
-.stage{border-radius:22px;background:radial-gradient(120% 90% at 50% 40%,#12404a 0%,#0b2329 60%,#081a1f 100%);border:1px solid var(--line);overflow:hidden;height:clamp(340px,46vh,460px)}
+.stage{border-radius:22px;background:radial-gradient(120% 90% at 50% 40%,#0F2E55 0%,#0B2140 60%,#08192D 100%);border:1px solid var(--line);overflow:hidden;height:clamp(340px,46vh,460px)}
 .read{position:absolute;left:0;right:0;bottom:22px;text-align:center;pointer-events:none;padding:0 16px}
 #rdMain{font:600 clamp(26px,4vw,40px)/1.1 Outfit,sans-serif}
 #rdSub{color:var(--mute);font-size:15px;margin-top:6px}
 .transport{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:18px}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
-.play{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;background:var(--coral);color:#2a0e05;font-weight:600;font-size:17px}
+.play{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;background:var(--coral);color:#2B1A12;font-weight:600;font-size:17px}
 .play svg{width:18px;height:18px}
 .lab{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;font-size:14px;white-space:nowrap}
-.chip[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#06231f;font-weight:600}
+.chip[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#08192D;font-weight:600}
 #left{font-variant-numeric:tabular-nums;color:var(--sea);font-weight:600}
 input[type=range]{-webkit-appearance:none;appearance:none;width:160px;height:28px;background:transparent}
 input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:var(--line)}
@@ -51,7 +51,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .sw{display:flex;align-items:center;gap:12px;background:none;border:0;padding:0;text-align:left;min-height:44px;width:100%}
 .dot{flex:none;width:44px;height:26px;border-radius:13px;background:var(--line);position:relative;transition:background .2s}
 .dot::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--ink);transition:left .2s}
-.sw[aria-pressed=true] .dot{background:var(--sea)}.sw[aria-pressed=true] .dot::after{left:21px;background:#06231f}
+.sw[aria-pressed=true] .dot{background:var(--sea)}.sw[aria-pressed=true] .dot::after{left:21px;background:#08192D}
 .sw small{display:block;color:var(--mute);font-size:13px}
 .card .lab input{flex:1;width:auto}
 .val{font-variant-numeric:tabular-nums;min-width:4.5em;text-align:right;color:var(--ink);white-space:nowrap}
@@ -102,6 +102,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
     <li>Nobody knows exactly how Egyptian music sounded 5,000 years ago. The ensemble uses instruments shown in tomb paintings (bow harp, reed flute, frame drum, sistrum), in a scale tuned to the 417 Hz tone.</li>
     <li><b>Astral remembering</b> follows the Monroe Institute's Gateway approach: lie down, use headphones, and let a binaural beat ease you from 10 Hz to 4 Hz over 18 minutes, the "mind awake, body asleep" edge Monroe calls Focus 10. Soft surf and pink noise sit underneath, as on the Gateway recordings. The music is in a bittersweet minor key, with a faded music box, warm strings, tape wobble and vinyl crackle, to feel like an old memory surfacing. It sets a 45-minute timer.</li>
     <li><b>Golden ratio calm</b> is built on 1.618: four soft tones each 1.618 times the last (100, 162, 262 and 424 Hz), bells whose overtones are 1.618 apart and that ring 5, 8 or 13 seconds apart, and a 6.18 Hz theta beat. The music swells for 3.8 seconds and fades for 6.2, so you can breathe with it at six breaths a minute. Slow breathing and calm music with a theta beat have some evidence for easing stress. The golden ratio itself has not been shown to change the brain.</li>
+    <li><b>Colours</b> follow the Japanese way of choosing a palette from the traditional colours (dentō-shoku) in a three-part combination, as in Sanzo Wada's colour-combination dictionary: kachi-iro (褐色) deep indigo as the ground, seiji (青磁) celadon as the support, and araishu (洗朱) washed vermilion as the one accent, with shironeri (白練) silk-white for text. The logo is an ensō, the Zen circle drawn in one breath, with a vermilion seal.</li>
     <li>Research on brainwave entrainment and specific frequencies such as 432 or 528 Hz is mixed. Treat these sounds as a relaxation and focus aid, not a treatment.</li>
   </ul>
 </section>
@@ -489,19 +490,19 @@ function draw(){
  const cx=W/2,cy=H*.44,R=Math.min(W,H)*.44,t=performance.now()/1000;
  const binOn=playing&&S.L.bin.on,rate=(binOn?.08+Math.min(S.beat,4)*.1:.05)*(slow?.3:1);
  for(let i=0;i<6;i++){const p=(t*rate+i/6)%1,r=R*.3+p*R*.7;
-  c.beginPath();c.arc(cx,cy,r,0,Math.PI*2);c.strokeStyle=`rgba(127,209,193,${(1-p)*(playing?.45:.18)})`;c.lineWidth=1.5;c.stroke()}
- const g=c.createRadialGradient(cx,cy,0,cx,cy,R*.34);g.addColorStop(0,playing?'rgba(255,132,102,.35)':'rgba(127,209,193,.15)');g.addColorStop(1,'rgba(255,132,102,0)');
+  c.beginPath();c.arc(cx,cy,r,0,Math.PI*2);c.strokeStyle=`rgba(105,176,172,${(1-p)*(playing?.45:.18)})`;c.lineWidth=1.5;c.stroke()}
+ const g=c.createRadialGradient(cx,cy,0,cx,cy,R*.34);g.addColorStop(0,playing?'rgba(251,150,110,.35)':'rgba(105,176,172,.15)');g.addColorStop(1,'rgba(251,150,110,0)');
  c.fillStyle=g;c.beginPath();c.arc(cx,cy,R*.34,0,Math.PI*2);c.fill();
  c.beginPath();const K=128;
  if(an&&playing){if(!buf)buf=new Uint8Array(an.fftSize);an.getByteTimeDomainData(buf)}
  for(let k=0;k<=K;k++){const a=k/K*Math.PI*2,v=an&&playing&&buf?(buf[Math.floor(k/K*(buf.length-1))]/128-1):Math.sin(a*3+t)*.02;
   const rr=R*.26+v*R*.35,x=cx+Math.cos(a)*rr,y=cy+Math.sin(a)*rr;k?c.lineTo(x,y):c.moveTo(x,y)}
- c.strokeStyle=playing?'#ff8466':'rgba(255,132,102,.5)';c.lineWidth=2;c.stroke();
+ c.strokeStyle=playing?'#FB966E':'rgba(251,150,110,.5)';c.lineWidth=2;c.stroke();
  requestAnimationFrame(draw)}
 /* ---------- App updates (Android app only) ---------- */
 const A=window.SR||{};
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let tt;window.toast=m=>{let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';e.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--sea);color:#06231f;padding:10px 16px;border-radius:999px;font-weight:600;z-index:9;display:none;max-width:90vw;text-align:center';document.body.appendChild(e)}
+let tt;window.toast=m=>{let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';e.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--sea);color:#08192D;padding:10px 16px;border-radius:999px;font-weight:600;z-index:9;display:none;max-width:90vw;text-align:center';document.body.appendChild(e)}
  e.textContent=m;e.style.display='block';clearTimeout(tt);tt=setTimeout(()=>e.style.display='none',2600)};
 window.onUpdate=(info,manual,err)=>{$('#updbtn').textContent='Check for updates';
  if(err){if(manual)toast('Could not check: '+err);return}

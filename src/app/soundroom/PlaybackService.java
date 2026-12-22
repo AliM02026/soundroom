@@ -134,7 +134,7 @@ public class PlaybackService extends Service {
           .setVisibility(Notification.VISIBILITY_PUBLIC)
           .setShowWhen(false)
           .setOngoing(playing)
-          .setColor(0xFFFF8466)
+          .setColor(0xFFFB966E)
           .addAction(new Notification.Action.Builder(
                   playing ? android.R.drawable.ic_media_pause : android.R.drawable.ic_media_play,
                   playing ? "Pause" : "Play", btn(ACTION_BTN_TOGGLE, 2)).build())

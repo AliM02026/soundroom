@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apk": "https://raw.githubusercontent.com/AliM02026/soundroom/main/releases/Soundroom-1.1.apk",
-  "sha256": "7429115099c4441d54fd84233da53cece95c4dcdfd99a0a260cf4bc8e964cf33",
-  "notes": "New Golden ratio calm journey, and the app now updates itself."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "https://raw.githubusercontent.com/AliM02026/soundroom/main/releases/Soundroom-1.2.apk",
+  "sha256": "f243975784343f3bfe76f73238d1ff48e38ba03eb6518dfcf17b639a062823df",
+  "notes": "New look in traditional Japanese colours (indigo, celadon and vermilion) and a new enso logo."
 }
