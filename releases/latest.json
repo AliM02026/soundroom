@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apk": "https://raw.githubusercontent.com/AliM02026/soundroom/main/releases/Soundroom-1.2.apk",
-  "sha256": "f243975784343f3bfe76f73238d1ff48e38ba03eb6518dfcf17b639a062823df",
-  "notes": "New look in traditional Japanese colours (indigo, celadon and vermilion) and a new enso logo."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "https://raw.githubusercontent.com/AliM02026/soundroom/main/releases/Soundroom-1.3.apk",
+  "sha256": "7e0b2034eef254bec94be304a6bec293ba9b26985257ad03268cb7d1ae765e45",
+  "notes": "New journey: Gentle hatha yoga, a 21-minute practice guided by a soft, hypnotic voice. Fixes short cuts and clicks in the music."
 }

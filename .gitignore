@@ -1,3 +1,4 @@
 build/
 base.html
 *.keystore
+__pycache__/
