@@ -8,6 +8,6 @@
 
 ## Rules
 - Code is Java 8 without lambdas (the `dx` dexer), compiled against android-23. Newer APIs only via reflection.
-- All sound is generated in `assets/index.html` (Web Audio). The WebView keeps `setBlockNetworkLoads(true)`; only `Updater.java` may use the network, and only for this repository.
+- All sound is generated in `assets/index.html` (Web Audio), except the guided voice: `assets/voice/hatha.js`, made by `tools/voice/make_hatha.py` (edit the script there and rerun it). The WebView keeps `setBlockNetworkLoads(true)`; only `Updater.java` may use the network, and only for this repository.
 - Keep personal data out of this repository.
 - Background playback depends on: no `web.onPause()`/`pauseTimers()`, renderer priority IMPORTANT, `PlaybackService` foreground + wake lock, and the page's 1–2 s look-ahead scheduling. Keep all four.
