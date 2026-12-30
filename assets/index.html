@@ -96,12 +96,12 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
     <li>Keep the volume low. These sounds work in the background and don't need to be loud.</li>
     <li><b>Screen off:</b> Soundroom keeps playing when you lock the phone or switch apps, and you can pause it from the notification or the lock screen. Pressing Back sends it to the background instead of closing it. To stop it completely, tap Stop in the notification.</li>
     <li><b>On Huawei phones,</b> stop the battery manager from closing Soundroom: Settings &gt; Battery &gt; App launch &gt; Soundroom, turn off <i>Manage automatically</i> and leave all three switches on.</li>
-    <li><b>Gentle hatha yoga</b> is an 18-minute beginner practice led by a computer-made voice. Speakers are fine, and you don't need headphones. It ends by itself. If you pause, it picks up at the same line, and the parts on its card let you jump ahead or repeat. Go slowly, breathe normally, and stop if you feel pain, dizziness or shortness of breath. If you have a health condition or a recent injury, ask your doctor first.</li>
+    <li><b>Gentle hatha yoga</b> is a 21-minute beginner practice led by a soft, computer-made voice with a slow echo. Speakers are fine. With headphones you also hear a quiet 6 Hz theta beat. It ends by itself. If you pause, it picks up at the same line, and the parts on its card let you jump ahead or repeat. Go slowly, breathe normally, and stop if you feel pain, dizziness or shortness of breath. If you have a health condition or a recent injury, ask your doctor first.</li>
     <li><b>Deep sleep descent</b> is built from published sleep research. A binaural beat on a 250 Hz carrier slides from 10 Hz down to 3 Hz over 20 minutes, the setup a 2018 study linked to longer deep sleep. Underneath are soft pink noise and a slow, instrumental major-key lullaby, which fades out between 38 and 45 minutes. It sets a 60-minute timer for you.</li>
     <li><b>Manifestation journey:</b> set a 15–20 minute timer, sit with your intention, and picture it as already done. The soft bell every minute is your cue to come back to the picture, or to repeat your affirmation, if your mind has wandered.</li>
     <li>The deep drone sits at 52 Hz, below what most laptop and phone speakers can play. Use headphones or a speaker with bass to feel it.</li>
     <li>Nobody knows exactly how Egyptian music sounded 5,000 years ago. The ensemble uses instruments shown in tomb paintings (bow harp, reed flute, frame drum, sistrum), in a scale tuned to the 417 Hz tone.</li>
-    <li><b>Astral remembering</b> follows the Monroe Institute's Gateway approach: lie down, use headphones, and let a binaural beat ease you from 10 Hz to 4 Hz over 18 minutes, the "mind awake, body asleep" edge Monroe calls Focus 10. Soft surf and pink noise sit underneath, as on the Gateway recordings. The music is in a bittersweet minor key, with a faded music box, warm strings, tape wobble and vinyl crackle, to feel like an old memory surfacing. It sets a 45-minute timer.</li>
+    <li><b>Astral remembering</b> follows the Monroe Institute's Gateway approach: lie down, use headphones, and let a binaural beat ease you from 10 Hz to 4 Hz over 18 minutes, the "mind awake, body asleep" edge Monroe calls Focus 10. Soft surf and pink noise sit underneath, as on the Gateway recordings. The music is in a bittersweet minor key, with a faded music box, warm strings and a soft tape echo (vinyl crackle is a button on its card), to feel like an old memory surfacing. It sets a 45-minute timer.</li>
     <li><b>Golden ratio calm</b> is built on 1.618: four soft tones each 1.618 times the last (100, 162, 262 and 424 Hz), bells whose overtones are 1.618 apart and that ring 5, 8 or 13 seconds apart, and a 6.18 Hz theta beat. The music swells for 3.8 seconds and fades for 6.2, so you can breathe with it at six breaths a minute. Slow breathing and calm music with a theta beat have some evidence for easing stress. The golden ratio itself has not been shown to change the brain.</li>
     <li><b>Colours</b> follow the Japanese way of choosing a palette from the traditional colours (dentō-shoku) in a three-part combination, as in Sanzo Wada's colour-combination dictionary: kachi-iro (褐色) deep indigo as the ground, seiji (青磁) celadon as the support, and araishu (洗朱) washed vermilion as the one accent, with shironeri (白練) silk-white for text. The logo is an ensō, the Zen circle drawn in one breath, with a vermilion seal.</li>
     <li>Research on brainwave entrainment and specific frequencies such as 432 or 528 Hz is mixed. Treat these sounds as a relaxation and focus aid, not a treatment.</li>
@@ -112,7 +112,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <script>
 {
 const L=[
- {id:'hatha',g:'Guided',n:'Gentle hatha yoga',h:'Spoken beginner practice, 18 min. Tap a part to jump to it'},
+ {id:'hatha',g:'Guided',n:'Gentle hatha yoga',h:'Spoken beginner practice, 21 min. Tap a part to jump to it'},
  {id:'bin',g:'Brainwaves',n:'Brainwave beat',h:'Binaural, needs headphones'},
  {id:'hemi',g:'Brainwaves',n:'Hemi-Sync layers',h:'Layered beats measured from Monroe Gateway tapes, needs headphones'},
  {id:'tone',g:'Tones',n:'Healing tone',h:'Pure solfeggio frequency'},
@@ -123,7 +123,7 @@ const L=[
  {id:'lullaby',g:'Music',n:'Sleep lullaby',h:'Slow felt piano and warm pad, 60 to 48 bpm'},
  {id:'ascend',g:'Music',n:'Ascension music',h:'Uplifting chords tuned to 528 Hz, brightening over 10 min'},
  {id:'golden',g:'Music',n:'Golden ratio',h:'Tones 1.618 apart, golden bells, breath swell (in 3.8 s, out 6.2 s)'},
- {id:'reverie',g:'Music',n:'Past-life reverie',h:'Faded music box, warm strings, tape echo, vinyl crackle'},
+ {id:'reverie',g:'Music',n:'Past-life reverie',h:'Faded music box, warm strings, tape echo. Vinyl crackle is optional'},
  {id:'rain',g:'Nature',n:'Rain',h:'Steady rain with drops'},
  {id:'ocean',g:'Nature',n:'Ocean waves',h:'Slow swells'},
  {id:'wind',g:'Nature',n:'Wind',h:'Gusting breeze'},
@@ -139,7 +139,7 @@ const FOCUS={F10:{n:'Focus 10',d:'Mind awake, body asleep',p:[[50,.25],[100,1.5]
  F21:{n:'Focus 21',d:'The bridge',p:[[200,4],[250,4],[300,4],[600,16],[750,16],[900,16]]},
  RET:{n:'Return',d:'Back to waking',p:[[475,16],[600,16]]}};
 const PRESETS=[
- {id:'hatha',n:'Gentle hatha yoga',d:'A calm voice guides you for 18 min: breath, warm-up, standing, floor, rest. Soft drone, waves and bowl',tone:432,guided:true,L:{hatha:.95,pad:.4,ocean:.3,bowl:.25}},
+ {id:'hatha',n:'Gentle hatha yoga',d:'A soft, hypnotic voice guides you for 21 min: breath, warm-up, standing, floor, rest. Theta 6 Hz, soft drone, waves and bowl',beat:6,car:140,mode:'bin',tone:432,guided:true,L:{hatha:.95,bin:.3,pad:.42,ocean:.28,bowl:.2}},
  {id:'golden',n:'Golden ratio calm',d:'6.18 Hz theta beat, tones spaced by 1.618, golden bells, slow breath swell',beat:6.18,car:161.8,mode:'bin',timer:30,L:{bin:.28,golden:.7,pink:.1}},
  {id:'astral',n:'Astral remembering',d:'Hemi-Sync layers through Focus 10, 12 and 15, soft surf, nostalgic past-life music',fseq:[[0,'F10'],[12,'F12'],[22,'F15'],[42,'RET']],timer:45,L:{hemi:.5,ocean:.3,pink:.15,reverie:.55}},
  {id:'descent',n:'Deep sleep descent',d:'Research-based: 10 to 3 Hz beat on 250 Hz, pink noise, lullaby that fades at 45 min',beat:10,car:250,mode:'bin',ramp:[[0,10],[3,10],[12,6],[20,3]],fades:{lullaby:[38,45]},timer:60,L:{bin:.4,pink:.45,lullaby:.55}},
@@ -151,7 +151,7 @@ const PRESETS=[
  {id:'focus',n:'Deep focus',d:'Gamma 40 Hz, pink noise, rain',beat:40,car:220,mode:'bin',L:{bin:.35,pink:.4,rain:.3}},
  {id:'heart',n:'528 Hz renewal',d:'528 Hz tone, bowl, breeze',tone:528,L:{tone:.35,bowl:.45,wind:.25,pad:.35}},
  {id:'fireside',n:'Fireside wind-down',d:'Theta 7 Hz, fire, wind',beat:7,car:180,mode:'bin',L:{bin:.35,fire:.6,wind:.2,pad:.3}}];
-const S={beat:6,car:200,mode:'bin',tone:432,master:.7,timer:0,preset:'',L:{},eg:{harp:true,ney:true,drum:true,sis:true},as:{pad:true,arp:true,shim:true,bell:true},rv:{box:true,pad:true,crk:true},focus:'F10',gd:{chord:true,bells:true,breath:true}};
+const S={beat:6,car:200,mode:'bin',tone:432,master:.7,timer:0,preset:'',L:{},eg:{harp:true,ney:true,drum:true,sis:true},as:{pad:true,arp:true,shim:true,bell:true},rv:{box:true,pad:true,crk:false},focus:'F10',gd:{chord:true,bells:true,breath:true},fix13:true};
 const EGP=[['harp','Harp'],['ney','Reed flute'],['drum','Frame drum'],['sis','Sistrum']];
 const ASP=[['pad','Chords'],['arp','Rising arpeggio'],['shim','Shimmer'],['bell','Intention bell']];
 const GDP=[['chord','Golden chord'],['bells','Golden bells'],['breath','Breath swell']];
@@ -161,7 +161,8 @@ L.forEach(l=>S.L[l.id]={on:false,v:l.id==='hatha'?.95:.5});
 const HA=window.HATHA||{len:0,parts:[],cues:[]},Y={pos:0,done:false};
 const minLeft=()=>Math.max(1,Math.round((HA.len-Y.pos)/60));
 const part=()=>{let k=0;HA.parts.forEach(([t],i)=>{if(Y.pos>=t-1)k=i});return k};
-try{const s=JSON.parse(localStorage.getItem('soundroom')||'null');if(s){Object.assign(S,s,{L:Object.assign(S.L,s.L||{}),timer:0});for(const k in S.L)S.L[k].on=!!S.L[k].on}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem('soundroom')||'null');if(s){Object.assign(S,s,{L:Object.assign(S.L,s.L||{}),timer:0});for(const k in S.L)S.L[k].on=!!S.L[k].on;
+ if(!s.fix13)S.rv.crk=false}}catch(e){}
 const $=q=>document.querySelector(q),$$=q=>document.querySelectorAll(q);
 const name=id=>L.find(l=>l.id===id).n;
 const band=b=>b<4?'Delta':b<8?'Theta':b<13?'Alpha':b<30?'Beta':'Gamma';
@@ -199,7 +200,8 @@ function mkNoise(type){const sr=ctx.sampleRate,n=sr*8,b=ctx.createBuffer(2,n,sr)
   const dr=d[n-1]-d[0];for(let i=0;i<n;i++)d[i]-=dr*i/n}
  return b}
 function init(){
- ctx=new (window.AudioContext||window.webkitAudioContext)();
+ // Ask for a 0.2 s sound buffer (the default is about 0.01 s), so a busy phone (or one with the screen off) does not drop out.
+ ctx=new (window.AudioContext||window.webkitAudioContext)({latencyHint:.2});
  master=ctx.createGain();master.gain.value=0;
  const comp=ctx.createDynamicsCompressor();comp.threshold.value=-12;comp.ratio.value=4;
  an=ctx.createAnalyser();an.fftSize=1024;
@@ -214,7 +216,7 @@ function burst(out,f,type,amp,at=0){const b=ctx.createBufferSource();b.buffer=B.
  const g=ctx.createGain();g.gain.value=amp;b.connect(fl).connect(g);
  if(ctx.createStereoPanner){const p=ctx.createStereoPanner();p.pan.value=Math.random()*1.6-.8;g.connect(p).connect(out)}else g.connect(out);
  b.start(ctx.currentTime+at)}
-function strike(out){const t=ctx.currentTime,f=S.tone/2;
+function strike(out){const t=ctx.currentTime+.4,f=S.tone/2;
  [[1,1,9],[2.71,.45,6],[5.15,.22,4],[8.43,.1,2.5]].forEach(([m,a,dur])=>[-.5,.5].forEach(dt=>{
   const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f*m+dt;
   g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(a*.16,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
@@ -231,6 +233,13 @@ function build(id){
  if(id==='hatha'){
   // Each spoken line is decoded up to 12 s ahead and started on the audio clock, so it stays on time with the screen off.
   let t0=0,run=false,next=0,gen=0,nodes=[],lab='';
+  // Hypnotic voice: warmed, doubled softly left and right, with a slow echo and a long, dark reverb.
+  const sr=ctx.sampleRate,low=filt('lowshelf',240),air=filt('highshelf',6500);low.gain.value=3;air.gain.value=-3;low.connect(air);air.connect(out);
+  const ir=ctx.createBuffer(2,Math.floor(sr*3.8),sr);
+  for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,2.8)}
+  const rev=ctx.createConvolver();rev.buffer=ir;air.connect(filt('lowpass',2600)).connect(rev);rev.connect(gain(.3)).connect(out);
+  const mg=ctx.createChannelMerger(2);[.019,.027].forEach((t,i)=>{const dl=ctx.createDelay(1);dl.delayTime.value=t;air.connect(dl);dl.connect(gain(.2)).connect(mg,0,i)});mg.connect(out);
+  const ec=ctx.createDelay(2),ef=filt('lowpass',1500),fb=gain(.3);ec.delayTime.value=.62;air.connect(ec);ec.connect(ef);ef.connect(fb).connect(ec);ef.connect(gain(.14)).connect(out);
   const bytes=b=>{const s=atob(b),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a.buffer};
   o.hold=()=>{gen++;run=false;nodes.forEach(n=>{try{n.stop()}catch(e){}});nodes=[]};
   o.seek=p=>{o.hold();Y.pos=p;Y.done=false};
@@ -240,7 +249,7 @@ function build(id){
   const tick=()=>{if(!live()||Y.done||!HA.len)return;if(!run)begin();
    Y.pos=Math.max(0,ctx.currentTime-t0);
    while(next<HA.cues.length&&HA.cues[next][0]<Y.pos+12){const q=HA.cues[next++],g=gen,at=t0+q[0];
-    ctx.decodeAudioData(bytes(q[2]),b=>{if(g!==gen)return;const n=ctx.createBufferSource();n.buffer=b;n.connect(out);
+    ctx.decodeAudioData(bytes(q[2]),b=>{if(g!==gen)return;const n=ctx.createBufferSource();n.buffer=b;n.connect(low);
      n.onended=()=>{nodes=nodes.filter(x=>x!==n)};nodes.push(n);n.start(Math.max(at,ctx.currentTime))},()=>{})}
    if(Y.pos>=HA.len){o.hold();Y.pos=0;Y.done=true;fading=true;master.gain.setTargetAtTime(0,ctx.currentTime,4);setTimeout(()=>{if(fading&&Y.done)pause()},14000)}
    const l=part()+'|'+minLeft();if(l!==lab){lab=l;sync()}};
@@ -271,17 +280,18 @@ function build(id){
   const bus=gain(1);bus.connect(out);bus.connect(rev);
   const ks=f=>{const n=Math.floor(sr*3.5),b=ctx.createBuffer(1,n,sr),d=b.getChannelData(0),p=Math.max(2,Math.round(sr/f));let lp=0;
    for(let i=0;i<p;i++){lp=lp*.5+(Math.random()*2-1)*.5;d[i]=lp}d[p]=d[0];
-   for(let i=p+1;i<n;i++)d[i]=.4985*(d[i-p]+d[i-p-1]);return b};
+   for(let i=p+1;i<n;i++)d[i]=.4985*(d[i-p]+d[i-p-1]);
+   for(let i=0,m=sr;i<m;i++)d[n-1-i]*=Math.sin(i/m*Math.PI/2);return b};
   const HB=sc.map(ks);
   const pluck=(i,t,v)=>{const s=ctx.createBufferSource();s.buffer=HB[i];const g=gain(v*.4);s.connect(filt('lowpass',3500)).connect(g);pan(g,-.35+Math.random()*.2).connect(bus);s.start(t)};
   let hi=4;
-  const harp=()=>{if(live()&&S.eg.harp){const t=ctx.currentTime+.05;
+  const harp=()=>{if(live()&&S.eg.harp){const t=ctx.currentTime+.4;
     hi=Math.max(0,Math.min(sc.length-1,hi+[-2,-1,-1,0,1,1,2][Math.floor(Math.random()*7)]));
     pluck(hi,t,.5+Math.random()*.4);
     if(Math.random()<.3)pluck(Math.max(0,hi-4),t+.02,.35);
     if(Math.random()<.2)pluck(Math.min(sc.length-1,hi+1),t+.18,.3)}
    later('harp',harp,700+Math.random()*1100)};
-  const ney=()=>{if(live()&&S.eg.ney){const t=ctx.currentTime+.05,nn=3+Math.floor(Math.random()*3);let idx=7+Math.floor(Math.random()*5),tt=t;
+  const ney=()=>{if(live()&&S.eg.ney){const t=ctx.currentTime+.4,nn=3+Math.floor(Math.random()*3);let idx=7+Math.floor(Math.random()*5),tt=t;
     const os=ctx.createOscillator();os.type='triangle';const vib=ctx.createOscillator();vib.frequency.value=5;const vg=gain(0);vib.connect(vg).connect(os.frequency);
     const env=gain(0);os.connect(filt('lowpass',2200)).connect(env);
     const br=ctx.createBufferSource();br.buffer=B.pink;br.loop=true;const bf=filt('bandpass',sc[idx]*2,6);br.connect(bf).connect(gain(.6)).connect(env);
@@ -296,9 +306,9 @@ function build(id){
   const hit=(k,t,v)=>{if(k==='D'){const x=ctx.createOscillator(),g=ctx.createGain();x.frequency.setValueAtTime(120,t);x.frequency.exponentialRampToValueAtTime(55,t+.3);
      g.gain.setValueAtTime(.5*v,t);g.gain.exponentialRampToValueAtTime(.001,t+.6);x.connect(g);pan(g,0).connect(bus);x.start(t);x.stop(t+.7)}
     else{if(Math.random()<.15)return;const s=ctx.createBufferSource();s.buffer=B.click;const g=gain(.3*v);s.connect(filt('bandpass',1600,1.2)).connect(g);pan(g,.1).connect(bus);s.start(t)}};
-  o.iv.push(setInterval(()=>{if(!live()||!S.eg.drum){nt=0;return}const now=ctx.currentTime;if(nt<now)nt=now+.05;
-   while(nt<now+1.6){const p=pat[step%8];if(p)hit(p[0],nt,p[1]*.6);step++;nt+=.42}},60));
-  const sis=()=>{if(live()&&S.eg.sis){const t=ctx.currentTime+.05;
+  o.iv.push(setInterval(()=>{if(!live()||!S.eg.drum){nt=0;return}const now=ctx.currentTime;if(nt<now)nt=now+.4;
+   while(nt<now+2.5){const p=pat[step%8];if(p)hit(p[0],nt,p[1]*.6);step++;nt+=.42}},60));
+  const sis=()=>{if(live()&&S.eg.sis){const t=ctx.currentTime+.4;
     for(const st of [0,.32])for(let k=0;k<9;k++){const s=ctx.createBufferSource();s.buffer=B.click;s.playbackRate.value=1.5+Math.random();
      const g=gain(.22);s.connect(filt('bandpass',4500+Math.random()*4000,10)).connect(g);pan(g,.35).connect(bus);s.start(t+st+Math.random()*.12)}}
    later('sis',sis,6000+Math.random()*7000)};
@@ -314,15 +324,15 @@ function build(id){
   const note=(f,t,v)=>{const g=gain(1);pan(g,Math.max(-.6,Math.min(.6,Math.log2(f/250)*.35))).connect(bus);
    for(let k=1;k<=5;k++){const fk=f*k*Math.sqrt(1+.0004*k*k);if(fk>6000)break;
     const a=v*.45*Math.pow(k,-1.3)*Math.exp(-.4*(k-1)),tau=2.8/(1+.7*(k-1)),x=ctx.createOscillator(),e=ctx.createGain();x.frequency.value=fk;
-    e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(a,t+.018);e.gain.setTargetAtTime(a*.3,t+.02,tau*.6);e.gain.setTargetAtTime(0,t+1.4,tau*1.4);
-    x.connect(e).connect(g);x.start(t);x.stop(t+3.8)}};
+    e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(a,t+.018);e.gain.setTargetAtTime(a*.3,t+.02,tau*.6);e.gain.setTargetAtTime(0,t+1.4,tau*1.4);e.gain.setTargetAtTime(0,t+3.4,.28); // fade right out: stopping a note that still sounds makes a click
+    x.connect(e).connect(g);x.start(t);x.stop(t+5.6)}};
   const padChord=(root,t,dur)=>{[root,root+2,root+4].forEach(d=>{let f=df(d,0);if(f>240)f/=2;
    [-.18,.18].forEach((dt,j)=>{const x=ctx.createOscillator(),e=ctx.createGain();x.frequency.value=f+dt;
     e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(.03,t+3);e.gain.setValueAtTime(.03,t+Math.max(3,dur-1.5));e.gain.linearRampToValueAtTime(0,t+dur+1.5);
     x.connect(e);pan(e,j?.4:-.4).connect(bus);x.start(t);x.stop(t+dur+1.6)})})};
   const born=ctx.currentTime;let nt=0,bi=0,bar=0,mel=4;
   o.iv.push(setInterval(()=>{if(!live()){nt=0;return}const now=ctx.currentTime;if(nt<now)nt=now+.1;
-   while(nt<now+1.6){const el=nt-born,bl=el<2280?1+.25*el/2280:1.25,b=bi%4,root=PROG[Math.floor(bar/2)%8],tones=[root,root+2,root+4];
+   while(nt<now+2.5){const el=nt-born,bl=el<2280?1+.25*el/2280:1.25,b=bi%4,root=PROG[Math.floor(bar/2)%8],tones=[root,root+2,root+4];
     if(b===0){if(bar%2===0)padChord(root,nt,bl*8);note(df(root,0),nt,.55);
      if(Math.random()<.55){mel=Math.max(2,Math.min(11,mel+[-2,-1,-1,0,1,1,2][Math.floor(Math.random()*7)]));
       const c=[...tones,...tones.map(x=>x+7)];mel=c.reduce((a,x)=>Math.abs(x-mel)<Math.abs(a-mel)?x:a,c[0]);note(df(mel,1),nt+.02,.5)}}
@@ -337,7 +347,7 @@ function build(id){
   const lp=filt('lowpass',1200);lp.frequency.setValueAtTime(1200,t0);lp.frequency.linearRampToValueAtTime(5200,t0+600);
   const bus=gain(1);bus.connect(lp);lp.connect(out);lp.connect(rev);
   const CH=[[1,5/4,3/2,2],[9/8,45/32,5/3,9/4],[5/6,1,5/4,5/3],[3/4,1,5/4,3/2]];let ci=0;
-  const chord=()=>{if(live()&&S.as.pad){const t=ctx.currentTime+.05,c=CH[ci%CH.length],env=ctx.createGain();
+  const chord=()=>{if(live()&&S.as.pad){const t=ctx.currentTime+.4,c=CH[ci%CH.length],env=ctx.createGain();
     env.gain.setValueAtTime(0,t);env.gain.linearRampToValueAtTime(1,t+3);env.gain.setValueAtTime(1,t+7);env.gain.linearRampToValueAtTime(0,t+10.5);env.connect(bus);
     [...c,c[0]/2].forEach((r,i)=>{const f=root*r;[['sine',-.6,.05],['triangle',.6,.03]].forEach(([ty,dt,a])=>{const x=ctx.createOscillator();x.type=ty;x.frequency.value=f+dt;const g=gain(i===4?.07:a);x.connect(g);pan(g,(i-2)*.15).connect(env);x.start(t);x.stop(t+11)})});
     if(S.as.arp)run(c,t+1.5)}
@@ -348,7 +358,7 @@ function build(id){
   const shimSw=gain(S.as.shim?1:0);shimSw.connect(bus);
   [1056,1584,2112].forEach((f,i)=>{const g=gain([.016,.01,.005][i]);osc(f).connect(g).connect(shimSw);osc(.13+i*.07).connect(gain([.012,.008,.004][i])).connect(g.gain)});
   o.iv.push(setInterval(()=>shimSw.gain.setTargetAtTime(S.as.shim?1:0,ctx.currentTime,.8),500));
-  const intention=()=>{if(live()&&S.as.bell){const t=ctx.currentTime+.05;[[1,1,7],[2.76,.4,5],[5.4,.15,3]].forEach(([m,a,d])=>{const x=ctx.createOscillator(),g=ctx.createGain();x.frequency.value=528*m;
+  const intention=()=>{if(live()&&S.as.bell){const t=ctx.currentTime+.4;[[1,1,7],[2.76,.4,5],[5.4,.15,3]].forEach(([m,a,d])=>{const x=ctx.createOscillator(),g=ctx.createGain();x.frequency.value=528*m;
      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.12*a,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d);x.connect(g).connect(bus);x.start(t);x.stop(t+d+.1)})}
    later('bell',intention,60000)};
   later('chord',chord,200);later('bell',intention,4000);
@@ -395,20 +405,20 @@ function build(id){
   const dl=ctx.createDelay(2);dl.delayTime.value=.75;const dlf=filt('lowpass',1400),fb=gain(.38);
   dl.connect(dlf);dlf.connect(fb).connect(dl);dlf.connect(gain(.45)).connect(tone);
   const bus=gain(1);bus.connect(tone);bus.connect(dl);
-  const wob=gain(9),flut=gain(2.5);osc(.37).connect(wob);osc(5.3).connect(flut);
+  const wob=gain(5),flut=gain(1);osc(.37).connect(wob);osc(5.3).connect(flut);
   const mk=(f,type)=>{const x=ctx.createOscillator();x.type=type;x.frequency.value=f;wob.connect(x.detune);flut.connect(x.detune);
    x.onended=()=>{try{wob.disconnect(x.detune);flut.disconnect(x.detune)}catch(e){}};return x};
   const CH=[[-4,0,3,7],[-9,-5,-2,5],[-2,2,5,7],[0,3,7,14],[-7,-4,0,7],[0,3,7,14],[-4,0,3,7],[-5,0,2,7]];
   let ci=0,cur=CH[0],mi=3;
   const chord=()=>{cur=CH[ci%CH.length];ci++;
-   if(live()&&S.rv.pad){const t=ctx.currentTime+.05,env=gain(0);env.connect(bus);
+   if(live()&&S.rv.pad){const t=ctx.currentTime+.4,env=gain(0);env.connect(bus);
     env.gain.setValueAtTime(0,t);env.gain.linearRampToValueAtTime(1,t+4);env.gain.setValueAtTime(1,t+9);env.gain.linearRampToValueAtTime(0,t+13.5);
     cur.forEach((s,i)=>[[-.3,'triangle'],[.3,'sine']].forEach(([dt,ty],j)=>{const x=mk(hz(s)+dt,ty),g=gain(i===0?.04:.028);x.connect(g);pan(g,j?.5:-.5).connect(env);x.start(t);x.stop(t+14)}));
     const b=mk(hz(cur[0]-12),'sine');b.connect(gain(.07)).connect(env);b.start(t);b.stop(t+14)}
    later('chord',chord,11000)};
   const box=(f,t,v)=>{const p=Math.random()*.5-.1;[[1,1,2.6],[2,.22,1.4],[5.04,.07,.6]].forEach(([m,a,d])=>{const x=mk(f*m,'sine'),g=ctx.createGain();
     g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v*a,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+d);x.connect(g);pan(g,p).connect(bus);x.start(t);x.stop(t+d+.05)})};
-  const melody=()=>{if(live()&&S.rv.box){const t=ctx.currentTime+.05,pool=[...cur.map(s=>s+12),...cur.map(s=>s+24)].sort((a,b)=>a-b);
+  const melody=()=>{if(live()&&S.rv.box){const t=ctx.currentTime+.4,pool=[...cur.map(s=>s+12),...cur.map(s=>s+24)].sort((a,b)=>a-b);
     mi=Math.max(0,Math.min(pool.length-1,mi+[-1,-1,0,1,1,-2,2][Math.floor(Math.random()*7)]));
     box(hz(pool[mi]),t,.09);if(Math.random()<.25)box(hz(pool[Math.max(0,mi-1)]),t+.38,.06)}
    later('box',melody,Math.random()<.15?4200:1300+Math.random()*1200)};
@@ -482,7 +492,7 @@ function sync(){
  tellApp()
 }
 let lastApp='';
-function tellApp(){if(!window.SR)return;const p=PRESETS.find(x=>x.id===S.preset),t=p?p.n:$('#rdMain').textContent,u=p?$('#rdMain').textContent:$('#rdSub').textContent,k=playing+'|'+t+'|'+u;
+function tellApp(){if(!window.SR)return;const p=PRESETS.find(x=>x.id===S.preset),t=p?p.n:$('#rdMain').textContent,u=p?$('#rdMain').textContent:$('#rdSub').textContent,k=playing+'|'+t+'|'+u.replace(/\d+\.\d+ Hz/,'');
  if(k===lastApp)return;lastApp=k;try{SR.state(playing,t,u)}catch(e){}}
 window.srToggle=()=>{playing?pause():play()};window.srPause=()=>{if(playing)pause()};
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;

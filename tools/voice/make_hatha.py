@@ -10,7 +10,8 @@ assets/voice/hatha.js: one mono MP3 per line plus the timeline the page plays th
 import base64, json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 
-VOICE, SPEED = 'af_heart', 0.82
+# A soft, breathy woman's voice: mostly the whispery "nicole", warmed with "heart". Slow on purpose.
+VOICE, SPEED = {'af_nicole': .7, 'af_heart': .3}, 0.8
 LEAD = 6      # seconds of music before the first line
 TAIL = 25     # seconds of music after the last line
 
@@ -75,7 +76,8 @@ SCRIPT = [
  ('Rest', "This is the last pose, and the most important one. Rest. Let your feet fall open. Turn your palms up. Close your eyes.", 10),
  (None, "Let your forehead be smooth. Let your jaw be loose. Let your shoulders sink into the floor.", 12),
  (None, "Let your belly be soft. Let your legs be heavy.", 14),
- (None, "There is nothing to do now. The breath moves by itself.", 45),
+ (None, "With every breath out, you sink a little deeper. Softer. Heavier. Quieter.", 16),
+ (None, "There is nothing to do now. The breath moves by itself.", 40),
  (None, "If your mind wanders, that is fine. Come back to the feeling of the ground, holding you.", 50),
  (None, "Somewhere inside, a small seed has been watered today. Nothing to force. Nothing to dig up. Only to come back, and water it again.", 45),
  (None, "Now begin to return. Let your breath grow a little deeper. Move your fingers, and your toes.", 12),
@@ -91,10 +93,11 @@ def main(model, voices, out):
     from kokoro_onnx import Kokoro
     os.makedirs(out, exist_ok=True)
     k = Kokoro(model, voices)
+    style = sum(w * k.get_voice_style(v) for v, w in VOICE.items())
 
     def one(i):
         wav, mp3 = f'{out}/{i:02d}.wav', f'{out}/{i:02d}.mp3'
-        a, sr = k.create(SCRIPT[i][1], voice=VOICE, speed=SPEED, lang='en-us')
+        a, sr = k.create(SCRIPT[i][1], voice=style, speed=SPEED, lang='en-us')
         loud = np.where(np.abs(a) > .01)[0]
         a = a[max(0, loud[0] - sr // 20): loud[-1] + sr // 5]
         n = sr // 100
@@ -102,7 +105,7 @@ def main(model, voices, out):
         rms = np.sqrt(np.mean(a[np.abs(a) > .02] ** 2))
         a = a * min(.13 / rms, .89 / np.abs(a).max())
         sf.write(wav, a, sr)
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '48k', mp3], check=True)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-af', 'deesser=i=0.35', '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '48k', mp3], check=True)
         return len(a) / sr
 
     with ThreadPoolExecutor(2) as ex:

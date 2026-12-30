@@ -78,6 +78,7 @@ public class PlaybackService extends Service {
             stopForeground(true);
             stopSelf();
         } else if (ACTION_STATE.equals(a)) {
+            boolean was = playing;
             playing = i.getBooleanExtra("playing", false);
             String t = i.getStringExtra("title");
             if (t != null && t.length() > 0) title = t;
@@ -85,7 +86,8 @@ public class PlaybackService extends Service {
             sub = s == null ? "" : s;
             if (playing) {
                 if (!wake.isHeld()) wake.acquire();
-                audio.requestAudioFocus(focus, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN);
+                // Only when playback starts: asking again on every title change can interrupt the sound.
+                if (!was) audio.requestAudioFocus(focus, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN);
                 session.setActive(true);
             } else {
                 release();
